@@ -9,6 +9,9 @@ Writing it to /output/entry.txt is all this program does.
 
 import os
 
+# Split across two literals only so the source stays readable; joined,
+# it is one line of 128 characters — comfortably inside the 199 limit,
+# with the rating first because a Yelp reader scans stars before words.
 REVIEW = (
     "★☆☆☆☆ Third packet this week, boiled in a mug at 2am — "
     "he calls me emergency food, yet I'm the only plan he's actually executed."
